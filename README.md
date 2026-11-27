@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-  <a href="https://developers.oxylabs.io/products/web-api"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
   <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -118,7 +118,7 @@ The first parameter is the `source`, which is really important because it sets t
 
 The default value is `Google` – when you use it, you can set the url as any Google search page, and all the other parameters will be extracted from the URL. 
 
-Although in this guide we’ll be using the `google_search` parameter, there's many others: `google_ads`, `google_travel_hotels`, `google_lens`, and more (full list [here](https://developers.oxylabs.io/api-targets/search-engines/google).
+Although in this guide we’ll be using the `google_search` parameter, there's many others: `google_ads`, `google_travel_hotels`, `google_lens`, and more (full list [here](https://developers.oxylabs.io/api-targets/search-engines/google?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877).
  
 Keep in mind that if you set the source as `google_search`, you cannot use the `url` parameter. Luckily, you can use several different parameters for acquiring public Google SERP data without having to create multiple URLs (more on that in the next paragraph.) 
 
@@ -143,7 +143,7 @@ payload = {
 That said, `google_search` and query are the two essential parameters for scraping public Google search data. If you want the API to return Google search results at this stage, you can use `payload`. Now, let’s move to the next parameter. 
 
 ## Location query parameters
-If you want to see the results from Germany, use the `geo_location` parameter— `'geo_location':'Germany'`. See the [documentation](https://developers.oxylabs.io/products/web-scraper-api/features/localization) for the `geo_location` parameter to learn more about the correct values.
+If you want to see the results from Germany, use the `geo_location` parameter— `'geo_location':'Germany'`. See the [documentation](https://developers.oxylabs.io/products/web-scraper-api/features/localization?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) for the `geo_location` parameter to learn more about the correct values.
 
 Also, here’s what changing the locale parameter looks like: 
 
@@ -156,7 +156,7 @@ payload = {
 }
 ```
 
-To learn more about the potential values of the locale parameter, check the [documentation](https://developers.oxylabs.io/products/web-scraper-api/features/localization/domain-locale), as well.  
+To learn more about the potential values of the locale parameter, check the [documentation](https://developers.oxylabs.io/products/web-scraper-api/features/localization/domain-locale?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877), as well.  
 
 If you send the above payload, you’ll receive search results in American English from google.de, just like anyone physically located in Germany would.
 
@@ -177,7 +177,7 @@ payload = {
 }
 ```
 
-Apart from the search parameters we’ve covered so far, there are a few more you can use to fine-tune your results – see our [documentation](https://developers.oxylabs.io/api-targets/search-engines/google/search/local-search#request-parameter-values) on collecting public Google Search data. 
+Apart from the search parameters we’ve covered so far, there are a few more you can use to fine-tune your results – see our [documentation](https://developers.oxylabs.io/api-targets/search-engines/google/search/local-search?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877#request-parameter-values) on collecting public Google Search data. 
 
 ### Python code for scraping Google search data
 
@@ -228,7 +228,7 @@ payload = {
 }
 ```
 
-When sent to the Google Scraper API, this payload will return the results in JSON. To see a detailed JSON data structure, see our [documentation](https://developers.oxylabs.io/api-targets/search-engines/google/search/search#structured-data). 
+When sent to the Google Scraper API, this payload will return the results in JSON. To see a detailed JSON data structure, see our [documentation](https://developers.oxylabs.io/api-targets/search-engines/google/search/search?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877#structured-data). 
 
 The key highlights: 
 
@@ -254,7 +254,7 @@ Alternatively, you can also take note of the `job_id` and send a GET request to 
 http://data.oxylabs.io/v1/queries/{job_id}/results/normalized?format=csv
 ```
 
-In case you need multiple data formats, you can utilize the [multi-format output](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage) feature to get all result types in a single API response. For example, the following will fetch parsed data, a screenshot of the page, and the raw HTML document:
+In case you need multiple data formats, you can utilize the [multi-format output](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) feature to get all result types in a single API response. For example, the following will fetch parsed data, a screenshot of the page, and the raw HTML document:
 
 ```
 https://data.oxylabs.io/v1/queries/{job_id}/results?type=parsed,png,raw
