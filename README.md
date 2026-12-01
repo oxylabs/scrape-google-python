@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-In this tutorial, we showcase how to scrape public Google data with Python and Oxylabs [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) (a part of Web Scraper API), which requires a subscription or **a free trial**.
+In this tutorial, we showcase how to scrape public Google data with Python and Oxylabs [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) (a part of Web Scraper API), which requires a subscription. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
   * [What is a Google SERP?](#what-is-a-google-serp)
   * [Is it legal to scrape Google results?](#is-it-legal-to-scrape-google-results)
@@ -43,7 +43,7 @@ The legality of scraping Google search data is largely discussed in the scraping
 1. Install required Python libraries
 To follow this guide on scraping Google search results, you’ll need the following: 
 
-- Credentials for Oxylabs' [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) – you can get a 7-day free trial by registering on the [dashboard](https://dashboard.oxylabs.io/);
+- Credentials for Oxylabs' [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/);
 - Python;
 - Requests library.
 
