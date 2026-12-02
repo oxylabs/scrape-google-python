@@ -43,7 +43,7 @@ The legality of scraping Google search data is largely discussed in the scraping
 1. Install required Python libraries
 To follow this guide on scraping Google search results, you’ll need the following: 
 
-- Credentials for Oxylabs' [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/);
+- Credentials for Oxylabs' [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877);
 - Python;
 - Requests library.
 
