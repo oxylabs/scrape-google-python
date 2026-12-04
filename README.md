@@ -23,6 +23,11 @@ In this tutorial, we showcase how to scrape public Google data with Python and O
     + [Python code for scraping Google search data](#python-code-for-scraping-google-search-data)
     + [Export scraped data to a CSV](#export-scraped-data-to-a-csv)
     + [Handling errors and exceptions](#handling-errors-and-exceptions)
+  * [Practical use cases](#practical-use-cases)
+  * [Why choose Oxylabs?](#why-choose-oxylabs)
+  * [FAQ](#faq)
+  * [Learn more](#learn-more)
+  * [Contacts](#contacts)
 
 ## What is a Google SERP? 
 
@@ -289,3 +294,65 @@ if response.status_code != 200:
 ```
 
 Looking to scrape data from other Google sources? [Google Sheets for Basic Web Scraping](https://github.com/oxylabs/web-scraping-google-sheets), [Google Play Scraper](https://github.com/oxylabs/google-play-scraper), [How To Scrape Google Jobs](https://github.com/oxylabs/how-to-scrape-google-jobs), [Google News Scrpaer](https://github.com/oxylabs/google-news-scraper), [How to Scrape Google Scholar](https://github.com/oxylabs/how-to-scrape-google-scholar), [How to Scrape Google Flights with Python](https://github.com/oxylabs/how-to-scrape-google-flights),  [Scrape Google Search Results](https://github.com/oxylabs/scrape-google-python), [Scrape Google Trends](https://github.com/oxylabs/how-to-scrape-google-trends)
+
+## Practical use cases
+
+| Use case | What you collect |
+| --- | --- |
+| Rank tracking | Your position for a keyword, per country and device, over time |
+| Competitor SERP analysis | Which domains hold the top results, and with what titles and snippets |
+| Keyword research | Related searches, People Also Ask entries and autocomplete suggestions |
+| SERP feature monitoring | Featured snippets, local packs, shopping results and ads for a query |
+| Brand and reputation monitoring | What appears when someone searches your brand name |
+| AI and LLM datasets | Structured search results collected at scale as training or grounding data |
+
+## Why choose Oxylabs?
+
+- **Any location:** country-, city- and device-level targeting, with proxies in 195 countries.
+- **Built-in proxy management:** a 177M+ rotating proxy pool across 195 countries, so you don't manage IPs yourself.
+- **Access handled for you:** CAPTCHA handling, JavaScript rendering and AI-driven fingerprinting are included.
+- **Structured output on demand:** results as clean JSON, HTML or Markdown, instead of parsing raw pages yourself.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+## FAQ
+
+### Can I scrape Google search results with plain Python requests?
+
+For a handful of queries, sometimes. At any volume Google rate-limits the IP, returns a consent or
+CAPTCHA page, and changes its markup often enough to break hand-written parsers. The API handles
+all three.
+
+### How do I get results for a specific country or city?
+
+Use the location parameters shown above. The request is made from that location, so the rankings,
+local results and language match what a user there sees.
+
+### How many results can I get per query?
+
+Set the number of results in the payload, within what Google itself returns for the query. Request
+further pages with the pagination parameters.
+
+### Can I get parsed results instead of raw HTML?
+
+Yes. Ask for parsed output and the API returns structured JSON — position, title, URL and
+description per result — so you don't maintain CSS selectors.
+
+### Is it legal to scrape Google search results?
+
+Scraping publicly available data is generally allowed, but it depends on your jurisdiction, the data
+you collect and how you use it. Respect Google's terms, avoid personal data and take legal advice
+for your specific project.
+
+## Learn more
+
+- [Oxylabs Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) — all parameters and request samples.
+- [How to Scrape Google Search Results](https://oxylabs.io/blog/how-to-scrape-google-search-results?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) — the companion guide.
+- [Web API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877)
+- [All Oxylabs integrations](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877)
+
+Other Google scraping repositories: [Google News Scraper](https://github.com/oxylabs/google-news-scraper), [How To Scrape Google Jobs](https://github.com/oxylabs/how-to-scrape-google-jobs), [How to Scrape Google Trends](https://github.com/oxylabs/how-to-scrape-google-trends), [How to Scrape Google Scholar](https://github.com/oxylabs/how-to-scrape-google-scholar), [How To Scrape Google Images](https://github.com/oxylabs/how-to-scrape-google-images), [How to Scrape Google Flights](https://github.com/oxylabs/how-to-scrape-google-flights), [Google Sheets for Basic Web Scraping](https://github.com/oxylabs/web-scraping-google-sheets)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
