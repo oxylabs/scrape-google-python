@@ -1,6 +1,6 @@
 # How to Scrape Google Search Results: Python Tutorial
 
-[![Oxylabs promo code](https://github.com/oxylabs/scrape-google-python/blob/main/21-Google-Scraper-API.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/scrape-google-python/blob/main/21-Google-Scraper-API.png)](https://oxylabs.io/products/web-api/scrape/serp/google?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-In this tutorial, we showcase how to scrape public Google data with Python and Oxylabs [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) (a part of Web Scraper API), which requires a subscription. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+In this tutorial, we showcase how to scrape public Google data with Python and Oxylabs’ [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877), which requires a subscription. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
   * [What is a Google SERP?](#what-is-a-google-serp)
   * [Is it legal to scrape Google results?](#is-it-legal-to-scrape-google-results)
@@ -40,6 +40,8 @@ Upon any discussion of scraping Google search results, you’ll likely run into 
 5. Local pack
 6. Related searches
 
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) instead.
+
 ## Is it legal to scrape Google results? 
 The legality of scraping Google search data is largely discussed in the scraping field. As a matter of fact, scraping publicly available data on the internet – including Google SERP data – is legal. However, it may vary from one situation to another, so it’s best to seek legal advice about your specific case. 
 
@@ -48,7 +50,7 @@ The legality of scraping Google search data is largely discussed in the scraping
 1. Install required Python libraries
 To follow this guide on scraping Google search results, you’ll need the following: 
 
-- Credentials for Oxylabs' [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877);
+- Credentials for Oxylabs' [SERP Scraper API](https://oxylabs.io/products/web-api/scrape/serp?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=scrape-google-python&groupid=877);
 - Python;
 - Requests library.
 
